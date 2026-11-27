@@ -6,15 +6,15 @@
     "file": "0.3.29/DevEN.apk",
     "sha256": "d37d25eb5518c778df1d75ac8c577a4ef4cd4b47c74c310ae0ef5eadc5d0a2d5"
   },
-  "version": "0.3.35",
-  "released": "2026-11-18T01:18:26.574Z",
+  "version": "0.3.36",
+  "released": "2026-11-27T20:59:54.723Z",
   "notes": [
-    "The app waits longer for the helper after the TV has been asleep",
-    "New episodes shows straight away and checks your shows in the background"
+    "Fixed the remote not working during a movie after using Jump to a provider group",
+    "Better problem reports for slow loading"
   ],
   "app": {
-    "file": "0.3.35/app.js",
-    "sha256": "4ae1ecd84fe61491efa60a70a3a57b58fabf715a68030d70640520567409c2bb"
+    "file": "0.3.36/app.js",
+    "sha256": "c33497a339d37dcc8b24e105e7e0a3606bcec8f8b1bfdd1ad23a4029b137dc4e"
   },
   "helper": {
     "file": "0.3.29/helper.cjs",
