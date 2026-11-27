@@ -6,15 +6,17 @@
     "file": "0.3.29/DevEN.apk",
     "sha256": "d37d25eb5518c778df1d75ac8c577a4ef4cd4b47c74c310ae0ef5eadc5d0a2d5"
   },
-  "version": "0.3.36",
-  "released": "2026-11-27T20:59:54.723Z",
+  "version": "0.3.37",
+  "released": "2026-11-27T21:19:24.757Z",
   "notes": [
-    "Fixed the remote not working during a movie after using Jump to a provider group",
-    "Better problem reports for slow loading"
+    "Shows' episode lists load much faster after the first visit",
+    "Episode lists open at the top",
+    "Play on a show goes to the episode after the last one you finished",
+    "New episodes stay marked New until you play them or for 3 days"
   ],
   "app": {
-    "file": "0.3.36/app.js",
-    "sha256": "c33497a339d37dcc8b24e105e7e0a3606bcec8f8b1bfdd1ad23a4029b137dc4e"
+    "file": "0.3.37/app.js",
+    "sha256": "cc03ed2234fc04fcf9c177599256f53c9df70f55e636581d4b86c3009af7b50e"
   },
   "helper": {
     "file": "0.3.29/helper.cjs",
