@@ -6,14 +6,15 @@
     "file": "0.3.29/DevEN.apk",
     "sha256": "d37d25eb5518c778df1d75ac8c577a4ef4cd4b47c74c310ae0ef5eadc5d0a2d5"
   },
-  "version": "0.3.41",
-  "released": "2026-11-28T17:15:59.588Z",
+  "version": "0.3.42",
+  "released": "2026-11-28T17:39:28.560Z",
   "notes": [
-    "A filter now narrows Movies and Series instead of replacing them: big trailer rows, Recently added in that language, and a row per genre and streaming service"
+    "Genre and filtered rows load much faster",
+    "Coming back to a row that was still loading lands on its first title, not See all"
   ],
   "app": {
-    "file": "0.3.41/app.js",
-    "sha256": "1f098c1eebdc16ee42dd9e96b42ae115eb7687b1275bc84ab6acefa9b287dbb6"
+    "file": "0.3.42/app.js",
+    "sha256": "654b606cb3c2a37e9ab82081b99979bb73b204a928cc71dff067c2bad61e14ff"
   },
   "helper": {
     "file": "0.3.29/helper.cjs",
