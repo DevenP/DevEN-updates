@@ -6,15 +6,15 @@
     "file": "0.3.29/DevEN.apk",
     "sha256": "d37d25eb5518c778df1d75ac8c577a4ef4cd4b47c74c310ae0ef5eadc5d0a2d5"
   },
-  "version": "0.3.42",
-  "released": "2026-11-28T17:39:28.560Z",
+  "version": "0.3.43",
+  "released": "2026-11-28T17:52:40.746Z",
   "notes": [
-    "Genre and filtered rows load much faster",
-    "Coming back to a row that was still loading lands on its first title, not See all"
+    "The row in front of you loads first while you scroll",
+    "No more jumping back to the top when a row that was loading turns out empty"
   ],
   "app": {
-    "file": "0.3.42/app.js",
-    "sha256": "654b606cb3c2a37e9ab82081b99979bb73b204a928cc71dff067c2bad61e14ff"
+    "file": "0.3.43/app.js",
+    "sha256": "d0c03e16e97b419546396980adff5c52391b73bbe516b5dfd9aed79689571199"
   },
   "helper": {
     "file": "0.3.29/helper.cjs",
