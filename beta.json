@@ -6,15 +6,14 @@
     "file": "0.3.29/DevEN.apk",
     "sha256": "d37d25eb5518c778df1d75ac8c577a4ef4cd4b47c74c310ae0ef5eadc5d0a2d5"
   },
-  "version": "0.3.43",
-  "released": "2026-11-28T17:52:40.746Z",
+  "version": "0.3.44",
+  "released": "2026-11-28T18:06:46.513Z",
   "notes": [
-    "The row in front of you loads first while you scroll",
-    "No more jumping back to the top when a row that was loading turns out empty"
+    "A TV coming back from a long sleep starts the newest version straight away"
   ],
   "app": {
-    "file": "0.3.43/app.js",
-    "sha256": "d0c03e16e97b419546396980adff5c52391b73bbe516b5dfd9aed79689571199"
+    "file": "0.3.44/app.js",
+    "sha256": "757e5f2b5e58941c13307162b1f6fe0997dd76c32778ef6852ddc3e03d755b11"
   },
   "helper": {
     "file": "0.3.29/helper.cjs",
