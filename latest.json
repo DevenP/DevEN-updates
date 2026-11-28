@@ -6,17 +6,18 @@
     "file": "0.3.29/DevEN.apk",
     "sha256": "d37d25eb5518c778df1d75ac8c577a4ef4cd4b47c74c310ae0ef5eadc5d0a2d5"
   },
-  "version": "0.3.38",
-  "released": "2026-11-28T00:46:39.540Z",
+  "version": "0.3.39",
+  "released": "2026-11-28T15:07:51.095Z",
   "notes": [
-    "Long shows load more episodes as you scroll, in either order",
-    "Oldest first starts at episode 1",
-    "Episode count shows every episode",
-    "The order and Episodes buttons respond right away"
+    "Messages from your provider now pop up, like on the MAG box",
+    "A warning in the last month before your subscription ends, and the end date in Settings › Provider",
+    "A clear screen when your provider turns the account down, instead of errors",
+    "Gentler on the provider: at most 6 requests at once",
+    "Settings buttons no longer get cut off, and ▼ no longer skips Unlink the box"
   ],
   "app": {
-    "file": "0.3.38/app.js",
-    "sha256": "d21acf5bfea7aad5ee93525c0a2584c937663af3ee44b62f1dae92b36aa0036a"
+    "file": "0.3.39/app.js",
+    "sha256": "991b967954ba4e9b756a41b87374ca14da5f60f927151bb5f9b67941bf461ad0"
   },
   "helper": {
     "file": "0.3.29/helper.cjs",
