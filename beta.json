@@ -6,18 +6,16 @@
     "file": "0.3.29/DevEN.apk",
     "sha256": "d37d25eb5518c778df1d75ac8c577a4ef4cd4b47c74c310ae0ef5eadc5d0a2d5"
   },
-  "version": "0.3.39",
-  "released": "2026-11-28T15:07:51.095Z",
+  "version": "0.3.40",
+  "released": "2026-11-28T16:51:02.860Z",
   "notes": [
-    "Messages from your provider now pop up, like on the MAG box",
-    "A warning in the last month before your subscription ends, and the end date in Settings › Provider",
-    "A clear screen when your provider turns the account down, instead of errors",
-    "Gentler on the provider: at most 6 requests at once",
-    "Settings buttons no longer get cut off, and ▼ no longer skips Unlink the box"
+    "Starts faster: only what Home needs is read at launch",
+    "Play starts sooner after resting on a title or episode",
+    "▼ goes to the next line even when it sits to the side (Play → Versions)"
   ],
   "app": {
-    "file": "0.3.39/app.js",
-    "sha256": "991b967954ba4e9b756a41b87374ca14da5f60f927151bb5f9b67941bf461ad0"
+    "file": "0.3.40/app.js",
+    "sha256": "70ff0b4e98fd58f39970f991568cd0e1a7ed4ac0997f0d456b6ae631510e6ee2"
   },
   "helper": {
     "file": "0.3.29/helper.cjs",
