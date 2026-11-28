@@ -6,16 +6,14 @@
     "file": "0.3.29/DevEN.apk",
     "sha256": "d37d25eb5518c778df1d75ac8c577a4ef4cd4b47c74c310ae0ef5eadc5d0a2d5"
   },
-  "version": "0.3.40",
-  "released": "2026-11-28T16:51:02.860Z",
+  "version": "0.3.41",
+  "released": "2026-11-28T17:15:59.588Z",
   "notes": [
-    "Starts faster: only what Home needs is read at launch",
-    "Play starts sooner after resting on a title or episode",
-    "▼ goes to the next line even when it sits to the side (Play → Versions)"
+    "A filter now narrows Movies and Series instead of replacing them: big trailer rows, Recently added in that language, and a row per genre and streaming service"
   ],
   "app": {
-    "file": "0.3.40/app.js",
-    "sha256": "70ff0b4e98fd58f39970f991568cd0e1a7ed4ac0997f0d456b6ae631510e6ee2"
+    "file": "0.3.41/app.js",
+    "sha256": "1f098c1eebdc16ee42dd9e96b42ae115eb7687b1275bc84ab6acefa9b287dbb6"
   },
   "helper": {
     "file": "0.3.29/helper.cjs",
