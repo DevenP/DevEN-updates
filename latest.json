@@ -6,14 +6,15 @@
     "file": "0.3.29/DevEN.apk",
     "sha256": "d37d25eb5518c778df1d75ac8c577a4ef4cd4b47c74c310ae0ef5eadc5d0a2d5"
   },
-  "version": "0.3.44",
-  "released": "2026-11-28T18:06:46.513Z",
+  "version": "0.3.45",
+  "released": "2026-12-01T22:41:45.662Z",
   "notes": [
-    "A TV coming back from a long sleep starts the newest version straight away"
+    "Running time and maturity rating on titles",
+    "Big tiles open straight to their picture, without the poster flash"
   ],
   "app": {
-    "file": "0.3.44/app.js",
-    "sha256": "757e5f2b5e58941c13307162b1f6fe0997dd76c32778ef6852ddc3e03d755b11"
+    "file": "0.3.45/app.js",
+    "sha256": "62872b2a3b52783a957377726f1bb2f9aa8863ef6817ddb8b5af8e6beb9886a2"
   },
   "helper": {
     "file": "0.3.29/helper.cjs",
