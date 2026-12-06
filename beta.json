@@ -6,15 +6,15 @@
     "file": "0.3.29/DevEN.apk",
     "sha256": "d37d25eb5518c778df1d75ac8c577a4ef4cd4b47c74c310ae0ef5eadc5d0a2d5"
   },
-  "version": "0.3.45",
-  "released": "2026-12-01T22:41:45.662Z",
+  "version": "0.3.46",
+  "released": "2026-12-06T05:52:48.380Z",
   "notes": [
-    "Running time and maturity rating on titles",
-    "Big tiles open straight to their picture, without the poster flash"
+    "Big tiles show each title's logo, like the title page",
+    "The line under a tile starts with the title's name"
   ],
   "app": {
-    "file": "0.3.45/app.js",
-    "sha256": "62872b2a3b52783a957377726f1bb2f9aa8863ef6817ddb8b5af8e6beb9886a2"
+    "file": "0.3.46/app.js",
+    "sha256": "5b5b929040ba045bc7f567ef3f3478aa5ac2d7103f1ce9fabc150004957e9a2a"
   },
   "helper": {
     "file": "0.3.29/helper.cjs",
