@@ -6,15 +6,17 @@
     "file": "0.3.29/DevEN.apk",
     "sha256": "d37d25eb5518c778df1d75ac8c577a4ef4cd4b47c74c310ae0ef5eadc5d0a2d5"
   },
-  "version": "0.3.46",
-  "released": "2026-12-06T05:52:48.380Z",
+  "version": "0.3.47",
+  "released": "2026-12-21T19:48:24.482Z",
   "notes": [
-    "Big tiles show each title's logo, like the title page",
-    "The line under a tile starts with the title's name"
+    "Posters, title logos and Trending work without a TMDB key of your own",
+    "Settings > Advanced: Reset DevEN starts the app fresh",
+    "Fixed signing in on devices that report their timezone oddly",
+    "A MAC your provider doesn't recognise now says so straight away"
   ],
   "app": {
-    "file": "0.3.46/app.js",
-    "sha256": "5b5b929040ba045bc7f567ef3f3478aa5ac2d7103f1ce9fabc150004957e9a2a"
+    "file": "0.3.47/app.js",
+    "sha256": "222a2f7aee6344f99ae2aa12fa4a8f29d0f0249bbca7dcb3c9b9804316d086e7"
   },
   "helper": {
     "file": "0.3.29/helper.cjs",
