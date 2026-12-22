@@ -6,15 +6,15 @@
     "file": "0.3.29/DevEN.apk",
     "sha256": "d37d25eb5518c778df1d75ac8c577a4ef4cd4b47c74c310ae0ef5eadc5d0a2d5"
   },
-  "version": "0.3.50",
-  "released": "2026-12-22T17:32:01.276Z",
+  "version": "0.3.51",
+  "released": "2026-12-22T17:40:07.811Z",
   "notes": [
-    "Live TV: categories and channels scroll with the highlight again",
-    "Side menu highlight moves the same smooth way as the other lists"
+    "Side menu: only the sliding highlight moves, no more second box fading",
+    "TVs no longer keep old styles from the installed version under the update"
   ],
   "app": {
-    "file": "0.3.50/app.js",
-    "sha256": "68f035ac71999e11929357acbfc19b3bc06a0aa67fb24513c5bc9dab21c4bcf6"
+    "file": "0.3.51/app.js",
+    "sha256": "81d9e64c8d1aa1921e12fa4c11047a212c9bbe0b131a2eb93061dc33e073f8df"
   },
   "helper": {
     "file": "0.3.29/helper.cjs",
