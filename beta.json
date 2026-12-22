@@ -6,17 +6,15 @@
     "file": "0.3.29/DevEN.apk",
     "sha256": "d37d25eb5518c778df1d75ac8c577a4ef4cd4b47c74c310ae0ef5eadc5d0a2d5"
   },
-  "version": "0.3.49",
-  "released": "2026-12-22T02:23:33.787Z",
+  "version": "0.3.50",
+  "released": "2026-12-22T17:32:01.276Z",
   "notes": [
-    "Screens fade in smoothly",
-    "Pressing OK gives a little press on what you picked",
-    "Live TV: the preview fades in, and channels show placeholders while loading",
-    "Player controls glide in and out"
+    "Live TV: categories and channels scroll with the highlight again",
+    "Side menu highlight moves the same smooth way as the other lists"
   ],
   "app": {
-    "file": "0.3.49/app.js",
-    "sha256": "11fd270f38a8cb236c3a2b1c5e220ac99d07f536144f6f93f2ecb229a070fcec"
+    "file": "0.3.50/app.js",
+    "sha256": "68f035ac71999e11929357acbfc19b3bc06a0aa67fb24513c5bc9dab21c4bcf6"
   },
   "helper": {
     "file": "0.3.29/helper.cjs",
