@@ -6,16 +6,17 @@
     "file": "0.3.29/DevEN.apk",
     "sha256": "d37d25eb5518c778df1d75ac8c577a4ef4cd4b47c74c310ae0ef5eadc5d0a2d5"
   },
-  "version": "0.3.48",
-  "released": "2026-12-22T02:10:37.387Z",
+  "version": "0.3.49",
+  "released": "2026-12-22T02:23:33.787Z",
   "notes": [
-    "Menus and lists: the highlight slides smoothly from item to item",
-    "Live TV: 'Tuning in' only shows once a channel's preview really starts",
-    "Pop-up menus no longer stretch across the whole screen"
+    "Screens fade in smoothly",
+    "Pressing OK gives a little press on what you picked",
+    "Live TV: the preview fades in, and channels show placeholders while loading",
+    "Player controls glide in and out"
   ],
   "app": {
-    "file": "0.3.48/app.js",
-    "sha256": "9e4c758d4fc749b56fe672c80913776cd8243ad9c076f7927fa35682d8ad5bbb"
+    "file": "0.3.49/app.js",
+    "sha256": "11fd270f38a8cb236c3a2b1c5e220ac99d07f536144f6f93f2ecb229a070fcec"
   },
   "helper": {
     "file": "0.3.29/helper.cjs",
