@@ -6,15 +6,14 @@
     "file": "0.3.29/DevEN.apk",
     "sha256": "d37d25eb5518c778df1d75ac8c577a4ef4cd4b47c74c310ae0ef5eadc5d0a2d5"
   },
-  "version": "0.3.53",
-  "released": "2026-12-22T19:09:25.300Z",
+  "version": "0.3.54",
+  "released": "2026-12-22T19:15:04.235Z",
   "notes": [
-    "Skipping with ◀ ▶ shows where you'll land and how much is left",
-    "Holding ◀ ▶ speeds up, with bigger steps on long movies"
+    "The player shows how far in you are, left of the progress bar"
   ],
   "app": {
-    "file": "0.3.53/app.js",
-    "sha256": "b513c285ec2a38c128e94ab32e383adb4881c019a73f2cf69f6b6a4aebcb691b"
+    "file": "0.3.54/app.js",
+    "sha256": "3ae9c33f2e46c7ccb18655c2a207f58af5845eab159324a673e9d55c4fdea2f7"
   },
   "helper": {
     "file": "0.3.29/helper.cjs",
