@@ -6,15 +6,15 @@
     "file": "0.3.29/DevEN.apk",
     "sha256": "d37d25eb5518c778df1d75ac8c577a4ef4cd4b47c74c310ae0ef5eadc5d0a2d5"
   },
-  "version": "0.3.52",
-  "released": "2026-12-22T18:31:54.813Z",
+  "version": "0.3.53",
+  "released": "2026-12-22T19:09:25.300Z",
   "notes": [
-    "Switching between tabs is quicker: recent tabs pick up where you left them",
-    "Smoother trailer handling when leaving Home"
+    "Skipping with ◀ ▶ shows where you'll land and how much is left",
+    "Holding ◀ ▶ speeds up, with bigger steps on long movies"
   ],
   "app": {
-    "file": "0.3.52/app.js",
-    "sha256": "4e412eb737393790d3f1a43c1741fb599a5cae454d62d99be35e8c891ae83e7f"
+    "file": "0.3.53/app.js",
+    "sha256": "b513c285ec2a38c128e94ab32e383adb4881c019a73f2cf69f6b6a4aebcb691b"
   },
   "helper": {
     "file": "0.3.29/helper.cjs",
